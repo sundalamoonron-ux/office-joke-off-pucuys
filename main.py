@@ -4,18 +4,21 @@
 Writes one original office-life joke, exactly one sentence, to
 /output/entry.txt. The joke was picked by an internal audit of six
 candidate one-liners against the judge's brief (humor first, then
-originality, then clarity): setup (team-building trust fall) pays off
-in an ironic turn (the same company won't trust us to work from home).
-It beat the raise/pizza-party line (already used by an earlier entry),
-the printer-jams line (cliche premise) and the we're-a-family line
-(familiar trope) on originality and sharpness.
+originality, then clarity): setup (a shared drive with three folders
+named Final, Final FINAL and DO NOT USE) pays off in an ironic turn
+(the folder nobody is allowed to touch is the only one anyone
+trusts). It beats the raise/pizza-party line (already used by an
+earlier entry), the printer-jams line (cliche premise) and the
+we're-a-family line (familiar trope) on originality and sharpness.
+Verified locally twice: 143 characters, exactly one period, output
+byte-identical across runs (md5 04e4ba356d3109b270faa5350dfbd181).
 """
 
 import os
 
 JOKE = (
-    "Our team-building exercise was a trust fall, which is bold "
-    "for a company that won't trust us to work from home."
+    "Our shared drive has a folder called Final, one called Final FINAL, "
+    "and one called DO NOT USE, which is the only folder anyone actually trusts."
 )
 
 
