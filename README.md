@@ -6,7 +6,7 @@
 
 One original office-life joke in exactly one sentence, written by `main.py` to `/output/entry.txt` for make.fun's "The One-Sentence Office Joke-Off" bounty ($2 in USDC).
 
-> Our team-building exercise was a trust fall, which is bold for a company that won't trust us to work from home.
+> Our shared drive has a folder called Final, one called Final FINAL, and one called DO NOT USE, which is the only folder anyone actually trusts.
 
 Run it:
 
